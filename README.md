@@ -18,8 +18,8 @@ Saya adalah mahasiswa Teknik Informatika yang memiliki fokus pada bidang Data An
    * Program Studi: Teknik Informatika
    * Status: Mahasiswa Aktif Semester 6
 
-2. **[Nama Sekolah Menengah Atas/Kejuruan]** (Tahun Lulus)
-   * Jurusan: [Nama Jurusan]
+2. **SMK 2 LPPM RI MAJALAYA** (2022)
+   * Jurusan: MUltimedia
 
 ---
 
@@ -33,18 +33,8 @@ Saya adalah mahasiswa Teknik Informatika yang memiliki fokus pada bidang Data An
 
 ---
 
-## PROYEK AKADEMIK
-### 1. SmartBuy Data Analysis Project
-* **Deskripsi**: Melakukan pembersihan data pada dataset transaksi SmartBuy dan menyusun dokumentasi teknis.
-* **Tools**: Excel & Tableau.
-* **Output**: Dashboard interaktif dan laporan PDF.
-
-### 2. [Judul Proyek Lainnya]
-* **Deskripsi**: Penjelasan singkat mengenai proyek yang pernah dibuat.
-
----
 
 ## KONTAK
-* **GitHub**: [github.com/username-anda](https://github.com/username-anda)
-* **Email**: [Alamat Email Anda]
-* **LinkedIn**: [Link Profil LinkedIn]
+* **GitHub**: [github.com/setiawanhadi28](https://github.com/setiawanhadi28)
+* **Email**: [setiawanhadi760@gmail.com]
+
