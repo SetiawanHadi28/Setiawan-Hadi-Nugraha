@@ -19,7 +19,7 @@ Saya adalah mahasiswa Teknik Informatika yang memiliki fokus pada bidang Data An
    * Status: Mahasiswa Aktif Semester 6
 
 2. **SMK 2 LPPM RI MAJALAYA** (2022)
-   * Jurusan: MUltimedia
+   * Jurusan: Multimedia
 
 ---
 
